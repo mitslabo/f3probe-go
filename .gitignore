@@ -1,0 +1,5 @@
+bin/
+*.so
+*.img
+*.bin
+*-output.txt
